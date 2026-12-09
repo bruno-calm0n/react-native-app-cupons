@@ -19,27 +19,40 @@ O app é organizado por telas, com navegação em pilha:
 
 ## Diagrama
 
-```mermaid
-flowchart LR
-    U[Usuário] --> N[AppNavigator<br/>React Navigation]
-    N --> A[Telas de autenticação<br/>Login, Cadastro, Senha]
-    N --> C[Telas de cupons<br/>Lista, Detalhe, Código]
-    N --> P[Telas de perfil<br/>Perfil, Dados, Loja]
-    A & C & P --> CO[Componentes + Tema<br/>styled-components]
-    C & P --> M[(Mocks<br/>cupons, lojas, cliente)]
-```
+![Diagrama de arquitetura do react-native-app-cupons](docs/arquitetura.svg)
 
 ## Linguagens e tecnologias
 
-| Tipo | Item |
-| --- | --- |
-| Linguagem | TypeScript |
-| Framework | React Native 0.81 com React 19 |
-| Plataforma | Expo SDK 54 e EAS Build |
-| Navegação | React Navigation (native stack) |
-| Estilização | styled-components |
-| Ícones | lucide-react-native, react-native-svg |
-| Fonte | Plus Jakarta Sans (expo-google-fonts) |
+<table>
+  <tr>
+    <td align="center"><b>Linguagens</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Mobile</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=white" alt="React Native">
+      <img src="https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white" alt="Expo">
+      <img src="https://img.shields.io/badge/React_Navigation-6B52AE?style=flat" alt="React Navigation">
+      EAS Build
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Estilização</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/styled--components-DB7093?style=flat&logo=styledcomponents&logoColor=white" alt="styled-components">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Interface</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Lucide-F56565?style=flat&logo=lucide&logoColor=white" alt="Lucide">
+      react-native-svg, Plus Jakarta Sans
+    </td>
+  </tr>
+</table>
 
 ## Como executar
 
