@@ -19,7 +19,7 @@ O app é organizado por telas, com navegação em pilha:
 
 ## Diagrama
 
-![Diagrama de arquitetura do react-native-app-cupons](docs/arquitetura.svg)
+![Diagrama de arquitetura do react-native-app-cupons](assets/arquitetura.svg)
 
 ## Linguagens e tecnologias
 
